@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+face-recognition
+opencv-python
+Pillow
+numpy
+scipy
+pip install scipy
